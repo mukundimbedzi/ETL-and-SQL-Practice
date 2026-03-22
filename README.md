@@ -7,7 +7,7 @@ Welcome to my data project repository! This space tracks my progress as I master
 Current Focus: ETL Module 1
 I am currently exploring the fundamentals of data movement and transformation. My goal is to build robust pipelines that turn raw data into actionable insights.
 
-🛠 Skills & Tools
+Skills & Tools
 Databases: SQL Server (Transact-SQL)
 
 ETL Tools: Power Query, SQL Import/Export Wizard
@@ -24,8 +24,10 @@ Repository Contents
 /Power-BI: Dashboard files (.pbix) showcasing data modeling and DAX.
 
 Certification Path
-[ ] PL-300: Microsoft Power BI Data Analyst (In Progress)
+PL-300: Microsoft Power BI Data Analyst (In Progress)
 
-[ ] DP-600: Microsoft Fabric Analytics Engineer
+DP-600: Microsoft Fabric Analytics Engineer
 
-[ ] AI-900: Azure AI Fundamentals
+AI-900: Azure AI Fundamentals
+
+[capture_20260322074440384.bmp](https://github.com/user-attachments/files/26163816/capture_20260322074440384.bmp)
